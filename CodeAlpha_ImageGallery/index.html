@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Archive — Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div>
+        <h1>Photo Archive</h1>
+        <p class="subtitle">Selected frames across landscape, structure, and quiet forms.</p>
+      </div>
+      <nav class="filter-bar" aria-label="Filter by category">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="architecture">Architecture</button>
+        <button class="filter-btn" data-filter="minimal">Minimal</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="gallery-wrap">
+    <div class="gallery-grid" id="galleryGrid">
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="images/misty-ridges.jpg" alt="Layered mountain ridges in morning fog" loading="lazy">
+        <figcaption>
+          <span class="title">Misty Ridges</span>
+          <span class="tag">Nature</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="images/concrete-arch.jpg" alt="Brutalist concrete archway in afternoon light" loading="lazy">
+        <figcaption>
+          <span class="title">Concrete Arch</span>
+          <span class="tag">Architecture</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="minimal" tabindex="0">
+        <img src="images/terracotta-still.jpg" alt="Terracotta vessel on stone ledge" loading="lazy">
+        <figcaption>
+          <span class="title">Terracotta Still</span>
+          <span class="tag">Minimal</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="images/desert-dunes.jpg" alt="Warm desert dunes under low sun" loading="lazy">
+        <figcaption>
+          <span class="title">Desert Dunes</span>
+          <span class="tag">Nature</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="images/courtyard-shadow.jpg" alt="Sharp geometric shadows in a quiet courtyard" loading="lazy">
+        <figcaption>
+          <span class="title">Courtyard Shadow</span>
+          <span class="tag">Architecture</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="minimal" tabindex="0">
+        <img src="images/stone-balance.jpg" alt="Three balanced river stones on a neutral surface" loading="lazy">
+        <figcaption>
+          <span class="title">Stone Balance</span>
+          <span class="tag">Minimal</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="images/coastal-horizon.jpg" alt="Calm sea horizon and dark shoreline rock" loading="lazy">
+        <figcaption>
+          <span class="title">Coastal Horizon</span>
+          <span class="tag">Nature</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="images/glass-facade.jpg" alt="Steel and glass grid facade reflecting daylight" loading="lazy">
+        <figcaption>
+          <span class="title">Glass Facade</span>
+          <span class="tag">Architecture</span>
+        </figcaption>
+      </figure>
+
+      <figure class="card" data-category="minimal" tabindex="0">
+        <img src="images/morning-linen.jpg" alt="Soft diagonal shadow across warm linen" loading="lazy">
+        <figcaption>
+          <span class="title">Morning Linen</span>
+          <span class="tag">Minimal</span>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close lightbox">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+
+    <div class="lb-content">
+      <img id="lbImage" src="" alt="">
+      <div class="lb-meta">
+        <span id="lbTitle"></span>
+        <span id="lbCounter"></span>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashu Pal — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">Ashu Pal</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">2nd Year B.Tech CSE · GL Bajaj Institute of Technology and Management</p>
+      <h1>Hi, I'm Ashu Pal. I build clean, responsive web interfaces.</h1>
+      <p class="hero-copy">
+        Computer Science undergraduate focused on core frontend fundamentals—semantic HTML,
+        structured CSS layouts, and vanilla JavaScript.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h2>About</h2>
+      <div class="about-grid">
+        <p>
+          I'm currently in my second year of Computer Science and Engineering at
+          <strong>GL Bajaj Institute of Technology and Management</strong>. I enjoy turning
+          straightforward ideas into working, fast-loading pages without relying on heavy
+          frameworks before mastering the basics.
+        </p>
+        <div class="edu-card">
+          <span class="label">Education</span>
+          <h3>B.Tech in Computer Science &amp; Engineering</h3>
+          <p>GL Bajaj Institute of Technology and Management</p>
+          <span class="meta">2nd Year · Undergraduate</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5 &amp; Semantic Markup</li>
+            <li>CSS3 (Flexbox, Grid, Responsive)</li>
+            <li>JavaScript (DOM, Events, Audio API)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Programming &amp; Core</h3>
+          <ul>
+            <li>C / C++</li>
+            <li>Python</li>
+            <li>Data Structures Basics</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>VS Code</li>
+            <li>GitHub Pages / Netlify</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <span class="project-stack">HTML · CSS · JS</span>
+          </div>
+          <h3>Photo Archive — Image Gallery</h3>
+          <p>
+            Responsive 3-column gallery with category filtering, hover transitions, and a
+            keyboard-accessible lightbox view.
+          </p>
+          <a href="../CodeAlpha_ImageGallery/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-num">02</span>
+            <span class="project-stack">HTML · CSS · JS</span>
+          </div>
+          <h3>Desk Calculator</h3>
+          <p>
+            Arithmetic calculator supporting live expression preview, operator precedence,
+            clear/backspace controls, and full keyboard input.
+          </p>
+          <a href="../CodeAlpha_Calculator/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-num">03</span>
+            <span class="project-stack">HTML · CSS · JS</span>
+          </div>
+          <h3>Desk Player — Music Player</h3>
+          <p>
+            Audio player interface with play/pause, next/previous track controls, seekable
+            progress bar, volume slider, and autoplay playlist.
+          </p>
+          <a href="../CodeAlpha_MusicPlayer/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section container reveal">
+      <h2>Resume</h2>
+      <div class="resume-box">
+        <div>
+          <h3>Ashu Pal — Curriculum Vitae</h3>
+          <p>B.Tech CSE (2nd Year), GL Bajaj Institute of Technology and Management.</p>
+        </div>
+        <a href="[resume-link.pdf]" class="btn btn-secondary">Download Resume (PDF)</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>Open to frontend internships, collaborations, and student projects.</p>
+          <ul class="contact-list">
+            <li><span>Email:</span> <a href="mailto:palashu1517gmail.com">palashu1517gmail.com</a></li>
+            <li><span>GitHub:</span> <a href="https://github.com/ashupal07" target="_blank" rel="noopener">github.com/ashupal07</a></li>
+            <li><span>LinkedIn:</span> <a href="https://linkedin.com/in/ashupal07" target="_blank" rel="noopener">linkedin.com/in/ashupal07</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Ashu Pal</span>
+      <span>GL Bajaj Institute of Technology and Management</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
